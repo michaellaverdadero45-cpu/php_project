@@ -1,0 +1,2 @@
+DirectoryIndex index.php index.html
+  add .htaccess to set index.php as main page
